@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Resume page for a web developer portfolio highlighting experience, skills, and project highlights." />
+  <meta name="author" content="Your Name" />
+  <title>Resume | Your Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">YourName</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="controls">
+        <button class="theme-toggle" id="theme-toggle-resume" aria-label="Toggle dark and light mode">Light</button>
+        <button class="menu-toggle" id="menu-toggle-resume" aria-label="Open navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--large">
+      <div class="container resume-hero">
+        <div>
+          <p class="eyebrow">Resume</p>
+          <h1>Professional experience and skills.</h1>
+          <p>Download this page or print it to share a clean, resume-ready summary of my development experience and strengths.</p>
+          <button class="button button--primary" onclick="window.print()">Print / Save PDF</button>
+        </div>
+        <div class="resume-summary">
+          <h2>Your Name</h2>
+          <p>Senior Web Developer</p>
+          <div class="resume-contact">
+            <span>Email: hello@yourdomain.com</span>
+            <span>Location: Remote / Worldwide</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--featured">
+      <div class="container resume-grid">
+        <article class="resume-card">
+          <h3>Experience</h3>
+          <div>
+            <strong>Senior Front-end Developer</strong>
+            <span>2024–Present</span>
+            <p>Leading front-end projects for product brands and delivering high-fidelity websites, performance improvements, and stronger user journeys.</p>
+          </div>
+          <div>
+            <strong>Front-end Developer</strong>
+            <span>2021–2024</span>
+            <p>Built responsive sites and landing pages for marketing campaigns, SaaS startups, and creative clients.</p>
+          </div>
+        </article>
+        <article class="resume-card">
+          <h3>Skills</h3>
+          <ul>
+            <li>HTML5, CSS3, JavaScript</li>
+            <li>React, Next.js, TypeScript</li>
+            <li>Responsive design, accessibility, SEO</li>
+            <li>Animation, motion UI, branded visual systems</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Highlights</p>
+          <h2>What I contribute to every project.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Professional delivery</h3>
+            <p>Fast turnarounds with clear communication and a focus on quality results.</p>
+          </article>
+          <article class="feature-card">
+            <h3>SEO-friendly structure</h3>
+            <p>Built with semantic HTML, alt text, metadata, and mobile-first performance in mind.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Brand-aligned visuals</h3>
+            <p>Design systems that feel distinctive while staying clean, accessible, and modern.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="current-year-resume"></span> Your Name. Resume prepared for modern hiring and client discovery.</p>
+      <div class="footer__links">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Project showcase page for a web developer portfolio with case studies and featured designs." />
+  <meta name="author" content="Your Name" />
+  <title>Projects | Your Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">YourName</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="controls">
+        <button class="theme-toggle" id="theme-toggle-projects" aria-label="Toggle dark and light mode">Light</button>
+        <button class="menu-toggle" id="menu-toggle-projects" aria-label="Open navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--large">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Projects</p>
+          <h1>Selected web projects that elevate brands.</h1>
+          <p>Each project showcases performance, modern design, and scalable front-end development for today's web.</p>
+        </div>
+        <div class="project-grid project-grid--wide">
+          <article class="project-card project-card--large">
+            <div class="project-card__tag">Brand website</div>
+            <h3>Premium agency landing page</h3>
+            <p>A modern homepage for a creative agency with bold visuals, messaging hierarchy, and mobile-first design.</p>
+            <a class="project-card__link" href="contact.html">Request a similar build</a>
+          </article>
+          <article class="project-card">
+            <div class="project-card__tag">Web app</div>
+            <h3>Dashboard interface</h3>
+            <p>Responsive dashboard design with intuitive charts, user flows, and a polished data-driven layout.</p>
+            <a class="project-card__link" href="contact.html">Request a similar build</a>
+          </article>
+          <article class="project-card">
+            <div class="project-card__tag">Product launch</div>
+            <h3>Conversion-focused landing page</h3>
+            <p>Speed optimized, engaging landing page designed for lead capture and product positioning.</p>
+            <a class="project-card__link" href="contact.html">Request a similar build</a>
+          </article>
+          <article class="project-card">
+            <div class="project-card__tag">Portfolio</div>
+            <h3>Personal brand showcase</h3>
+            <p>Beautiful, accessible portfolio page with clean typography and animation that feels premium.</p>
+            <a class="project-card__link" href="contact.html">Request a similar build</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Project details</p>
+          <h2>Designed for business goals and user-friendly interaction.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Accessible by design</h3>
+            <p>Clear layouts and keyboard-friendly navigation ensure each page is usable by all audiences.</p>
+          </article>
+          <article class="feature-card">
+            <h3>SEO optimized structure</h3>
+            <p>Semantic HTML, thoughtful content flow, and meta optimization for better visibility.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Fast page loads</h3>
+            <p>Optimized assets, minimal CSS, and modern animation techniques boost load performance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="current-year-projects"></span> Your Name. High-quality web solutions for modern brands.</p>
+      <div class="footer__links">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premium portfolio platform for a web developer showcasing skills, projects, and professional experience." />
+  <meta name="author" content="Your Name" />
+  <title>Your Name | Web Developer Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">YourName</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="controls">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark and light mode">Light</button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section section--large" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">Web Developer & Designer</span>
+          <h1>Crafting modern digital experiences that build trust and drive growth.</h1>
+          <p>I'm a web developer focused on professional websites, custom interfaces, and polished front-end products for startups, agencies, and ambitious brands.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#projects">View Projects</a>
+            <a class="button button--secondary" href="resume.html">View Resume</a>
+            <a class="button button--ghost" href="contact.html">Contact Me</a>
+          </div>
+          <div class="hero__skills">
+            <span>React</span>
+            <span>Next.js</span>
+            <span>TypeScript</span>
+            <span>UI/UX</span>
+            <span>SEO</span>
+          </div>
+        </div>
+
+        <div class="hero__panel">
+          <div class="profile-card">
+            <div class="profile-card__image">
+              <img src="assets/avatar.svg" alt="Avatar illustration" width="220" height="220" />
+            </div>
+            <div class="profile-card__info">
+              <p class="profile-card__role">Hi, I’m</p>
+              <h2>Your Name</h2>
+              <p>Front-end developer building premium sites with elegant interactions, fast load speed, and responsive layouts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Core strengths</p>
+          <h2>Professional skills that power exceptional websites</h2>
+          <p>From modern component-driven interfaces to attention-grabbing visual polish, I help brands launch memorable online experiences.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Modern interfaces</h3>
+            <p>Clean layouts, scalable design systems, and polished UI that supports conversions and client trust.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Performance first</h3>
+            <p>Lightweight code, optimized assets, and accessible content for fast loading on every device.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Responsive design</h3>
+            <p>Fully responsive experiences that feel natural on mobile, tablet, and desktop screens.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Brand-focused styling</h3>
+            <p>Professional color palettes, thoughtful typography, and modern motion for premium polish.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--featured" id="projects">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <p class="eyebrow">Featured work</p>
+            <h2>Selected projects for digital brands and SaaS businesses</h2>
+          </div>
+          <a class="button button--ghost" href="projects.html">See all projects</a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card__tag">E-commerce</div>
+            <h3>Modern Storefront</h3>
+            <p>A premium online shop experience built for fast checkout and clarity across desktop and mobile.</p>
+            <a href="projects.html" class="project-card__link">View case study</a>
+          </article>
+          <article class="project-card">
+            <div class="project-card__tag">Portfolio</div>
+            <h3>Creative Agency Launch</h3>
+            <p>A polished, responsive site for a creative studio with smooth transitions and strong visual storytelling.</p>
+            <a href="projects.html" class="project-card__link">View case study</a>
+          </article>
+          <article class="project-card">
+            <div class="project-card__tag">SaaS</div>
+            <h3>Product Landing Page</h3>
+            <p>High-converting landing page featuring persuasive messaging, pricing blocks, and reliable UI components.</p>
+            <a href="projects.html" class="project-card__link">View case study</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--stats">
+      <div class="container stats-grid">
+        <article class="stat-card">
+          <p class="stat-card__value">8+</p>
+          <p class="stat-card__label">Years experience</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-card__value">50+</p>
+          <p class="stat-card__label">Websites shipped</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-card__value">100%</p>
+          <p class="stat-card__label">Responsive delivery</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-card__value">Faster</p>
+          <p class="stat-card__label">Performance optimized</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="current-year"></span> Your Name. Built for clarity, speed, and strong first impressions.</p>
+      <div class="footer__links">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

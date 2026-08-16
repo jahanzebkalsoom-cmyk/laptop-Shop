@@ -1,0 +1,28 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+  color: #1f2937;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.app-header {
+  background: rgba(255, 255, 255, 0.88);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.15);
+  text-align: center;
+}
+
+.app-header h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.app-header p {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #334155;
+}

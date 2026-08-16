@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact page for a web developer portfolio with a professional contact form and direct messaging options." />
+  <meta name="author" content="Your Name" />
+  <title>Contact | Your Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">YourName</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="controls">
+        <button class="theme-toggle" id="theme-toggle-contact" aria-label="Toggle dark and light mode">Light</button>
+        <button class="menu-toggle" id="menu-toggle-contact" aria-label="Open navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--large">
+      <div class="container contact-hero">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h1>Let’s build your next website or product launch.</h1>
+          <p>Whether you need a full website, landing page, or a fast portfolio refresh, I’m ready to help turn your goals into a polished web experience.</p>
+          <div class="contact-info">
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>
+            </div>
+            <div>
+              <strong>Location</strong>
+              <p>Remote / Worldwide</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h2>Send a message</h2>
+          <form class="contact-form" action="mailto:hello@yourdomain.com" method="post" enctype="text/plain">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="6" placeholder="Tell me about your project" required></textarea>
+            </label>
+            <button type="submit" class="button button--primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Why work with me</p>
+          <h2>Professional delivery, timely communication, and beautiful outcomes.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Transparent process</h3>
+            <p>Clear milestones, honest timelines, and consistent status updates for every project.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Premium finish</h3>
+            <p>Designs and code that look polished while remaining easy to maintain and grow.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Modern web tech</h3>
+            <p>Built with current best practices, responsive layouts, and accessible interactions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="current-year-contact"></span> Your Name. Contact for premium website projects.</p>
+      <div class="footer__links">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

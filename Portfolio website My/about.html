@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About page for a professional web developer portfolio showcasing background, expertise, and services." />
+  <meta name="author" content="Your Name" />
+  <title>About | Your Name</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">YourName</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="controls">
+        <button class="theme-toggle" id="theme-toggle-about" aria-label="Toggle dark and light mode">Light</button>
+        <button class="menu-toggle" id="menu-toggle-about" aria-label="Open navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--large">
+      <div class="container about-hero">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h1>Hi, I’m Your Name — a web developer focused on polished digital experiences.</h1>
+          <p>With years of experience creating websites for startups, agencies, and personal brands, I deliver modern interfaces that look premium and work effortlessly across devices.</p>
+          <a class="button button--primary" href="projects.html">See my work</a>
+        </div>
+        <div class="about-hero__card">
+          <div class="profile-card__image profile-card__image--small">
+            <img src="assets/avatar.svg" alt="Avatar illustration" width="180" height="180" />
+          </div>
+          <div class="about-hero__details">
+            <h2>From concept to launch</h2>
+            <p>I pair thoughtful design with performance-first development so each project feels premium, loads quickly, and makes an impact.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Experience</p>
+          <h2>What I bring to every project</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline__item">
+            <span>2025</span>
+            <div>
+              <h3>Senior Front-end Developer</h3>
+              <p>Built scalable websites for product launches, improving user engagement and conversion metrics through thoughtful UI design.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <span>2023</span>
+            <div>
+              <h3>Agency Web Developer</h3>
+              <p>Delivered responsive sites for creative teams, focusing on performance, accessibility, and modern web animations.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <span>2021</span>
+            <div>
+              <h3>Freelance projects</h3>
+              <p>Launched websites for startups, consultants, and smaller brands with a premium look and strong mobile-first UX.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--stats">
+      <div class="container stats-grid">
+        <article class="stat-card">
+          <p class="stat-card__value">24/7</p>
+          <p class="stat-card__label">Responsive support</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-card__value">9.8</p>
+          <p class="stat-card__label">Client satisfaction</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-card__value">500ms</p>
+          <p class="stat-card__label">Average page load</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--featured">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">How I work</p>
+          <h2>Delivering quality with speed and clarity</h2>
+        </div>
+        <div class="process-grid">
+          <article class="process-card">
+            <h3>Strategy</h3>
+            <p>Understand your goals, audience, and brand priorities before choosing the right design direction.</p>
+          </article>
+          <article class="process-card">
+            <h3>Design</h3>
+            <p>Create clean, premium visuals that support conversion and reflect your brand identity with confidence.</p>
+          </article>
+          <article class="process-card">
+            <h3>Build</h3>
+            <p>Develop responsive, accessible sites using best practices for reliable performance and usability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="current-year-about"></span> Your Name. Professional websites built with care.</p>
+      <div class="footer__links">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
